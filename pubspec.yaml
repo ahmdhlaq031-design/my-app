@@ -1,0 +1,21 @@
+name: minecraft_lan_vpn
+description: شبكة وهمية للعب ماينكرافت اونلاين
+version: 1.0.0
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.0.0
+  permission_handler: ^11.0.0
+  network_info_plus: ^4.0.0
+  device_info_plus: ^9.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
